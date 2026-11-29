@@ -35,4 +35,4 @@ Etiquetas en formularios, texto alternativo en imágenes, enlace «Ir al conteni
 
 ## Diseño
 Figma: https://www.figma.com/design/2VPRNu6b2H0FCBZEhrYo6u
-Wireflows (Miro): https://miro.com/app/board/uXjVGkflEds=/
+Wireflows (Miro): https://miro.com/app/live-embed/uXjVGkflEds=/?embedMode=view_only_without_ui&moveToViewport=5335%2C-26%2C4627%2C2217&embedId=27136512062
